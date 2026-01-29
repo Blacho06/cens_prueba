@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CENS - Balance de Energía</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <img src="img/cens_logo.png" alt="Logo CENS" class="logo">
+    
+    <div class="container">
+        <h1>CENS</h1>
+        <h2>Balance de Energía por Transformador</h2>
+
+        <div class="formulario">
+            <div class="input-group">
+                <label for="entregada">Energía entregada (kWh):</label>
+                <input type="number" id="entregada" placeholder="0.00">
+            </div>
+
+            <div class="input-group">
+                <label for="consumida">Energía consumida por clientes (kWh):</label>
+                <input type="number" id="consumida" placeholder="0.00">
+            </div>
+
+            <button onclick="calcularPerdida()">Calcular pérdida</button>
+
+            <div id="alerta" class="alerta oculto"></div>
+        </div>
+    </div>
+
+    <script src="calculo.js"></script>
+</body>
+</html>
